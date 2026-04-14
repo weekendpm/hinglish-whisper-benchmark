@@ -1,0 +1,21 @@
+clip_id,text,language,category,source,filepath
+01_hindi_01,मेरा नाम राहुल है और मैं मुंबई में रहता हूँ।,hi,pure_hindi,gtts_synthetic,clips/01_hindi_01.mp3
+01_hindi_02,आपका ऑर्डर कल तक डिलीवर हो जाएगा।,hi,pure_hindi,gtts_synthetic,clips/01_hindi_02.mp3
+01_hindi_03,कृपया अपना पासवर्ड दोबारा दर्ज करें।,hi,pure_hindi,gtts_synthetic,clips/01_hindi_03.mp3
+02_english_01,My account number is 9876543210 and I need to reset my UPI PIN.,en,pure_english_indian,gtts_synthetic,clips/02_english_01.mp3
+02_english_02,Please check the EMI status for my loan taken from HDFC Bank.,en,pure_english_indian,gtts_synthetic,clips/02_english_02.mp3
+02_english_03,The delivery will reach Koramangala by Tuesday evening.,en,pure_english_indian,gtts_synthetic,clips/02_english_03.mp3
+03_hinglish_01,"Mera order abhi tak deliver nahi hua, please check karo.",hi,hinglish,gtts_synthetic,clips/03_hinglish_01.mp3
+03_hinglish_02,"Aaj meeting 3 baje hai, uske baad hum lunch pe chalenge.",hi,hinglish,gtts_synthetic,clips/03_hinglish_02.mp3
+03_hinglish_03,"Yeh app bahut slow hai, loading time kam karo please.",hi,hinglish,gtts_synthetic,clips/03_hinglish_03.mp3
+03_hinglish_04,"Maine already payment kar diya hai, refund kab milega?",hi,hinglish,gtts_synthetic,clips/03_hinglish_04.mp3
+03_hinglish_05,"Support team se baat karni hai, hold pe mat rakho.",hi,hinglish,gtts_synthetic,clips/03_hinglish_05.mp3
+04_names_01,Priya Krishnamurthy se baat karni hai accounts department mein.,hi,indian_names,gtts_synthetic,clips/04_names_01.mp3
+04_names_02,Venkatesh Subramaniam ka order Thiruvananthapuram branch pe hai.,hi,indian_names,gtts_synthetic,clips/04_names_02.mp3
+04_names_03,Please connect me to Abhijit Bhattacharya from the Kolkata office.,en,indian_names,gtts_synthetic,clips/04_names_03.mp3
+05_address_01,"Mera address hai 42 Linking Road, Bandra West, Mumbai 400050.",hi,address_pin,gtts_synthetic,clips/05_address_01.mp3
+05_address_02,"Please deliver to flat number 7B, Indiranagar, Bengaluru, PIN 560038.",en,address_pin,gtts_synthetic,clips/05_address_02.mp3
+05_address_03,"Gurgaon sector 29, Haryana, pin code 122001 pe bhej do.",hi,address_pin,gtts_synthetic,clips/05_address_03.mp3
+06_callcenter_01,"Aapka complaint number hai CR-4421, hum 48 ghante mein resolve karenge.",hi,callcenter,gtts_synthetic,clips/06_callcenter_01.mp3
+06_callcenter_02,"Your ticket ID is TKT dash 9 9 8 7, escalation team will call back.",en,callcenter,gtts_synthetic,clips/06_callcenter_02.mp3
+06_callcenter_03,"Main aapki problem samajh gaya, ek minute hold karein please.",hi,callcenter,gtts_synthetic,clips/06_callcenter_03.mp3

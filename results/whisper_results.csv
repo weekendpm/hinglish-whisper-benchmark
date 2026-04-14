@@ -1,0 +1,21 @@
+clip_id,category,language,model,reference,hypothesis,wer,inference_sec
+01_hindi_01,pure_hindi,hi,whisper-1,मेरा नाम राहुल है और मैं मुंबई में रहता हूँ।,मेरा नाम राहुल है और मैं मुंबई में रहता हूँ।,0.0,4.48
+01_hindi_02,pure_hindi,hi,whisper-1,आपका ऑर्डर कल तक डिलीवर हो जाएगा।,आपका ओर्डर कल तक डिलीवर हो जाएगा।,0.1429,2.3
+01_hindi_03,pure_hindi,hi,whisper-1,कृपया अपना पासवर्ड दोबारा दर्ज करें।,कृपया अपना पास्वर्ट दूबारा दर्ज करें।,0.3333,2.35
+02_english_01,pure_english_indian,en,whisper-1,My account number is 9876543210 and I need to reset my UPI PIN.,My account number is 9876543210 and I need to reset my UPI PIN.,0.0,1.21
+02_english_02,pure_english_indian,en,whisper-1,Please check the EMI status for my loan taken from HDFC Bank.,Please check the EMI status for my loan taken from HDFC Bank.,0.0,1.38
+02_english_03,pure_english_indian,en,whisper-1,The delivery will reach Koramangala by Tuesday evening.,The delivery will reach Kormangala by Tuesday evening.,0.125,0.82
+03_hinglish_01,hinglish,hi,whisper-1,"Mera order abhi tak deliver nahi hua, please check karo.","मेरा ओर्डर अभी तक डिलीवर नहीं हुआ, फ्लीस चेक करो।",1.0,1.08
+03_hinglish_02,hinglish,hi,whisper-1,"Aaj meeting 3 baje hai, uske baad hum lunch pe chalenge.","आज मीटिंग थ्री बजे है, उसके बाद हम लंच पे चलेगे।",1.0,1.34
+03_hinglish_03,hinglish,hi,whisper-1,"Yeh app bahut slow hai, loading time kam karo please.",ये रप बहुत स्लो है। लोडिंग टाइम कम करो प्लीज।,1.0,10.17
+03_hinglish_04,hinglish,hi,whisper-1,"Maine already payment kar diya hai, refund kab milega?",मैंने ओरेडी पेविमेंट कर दिया हैं। रिफन्ट कब मिलेगा?,1.0,7.67
+03_hinglish_05,hinglish,hi,whisper-1,"Support team se baat karni hai, hold pe mat rakho.","सपोर्ट टीम से बात करनी है, होल्ड पे मत राखो।",1.0,0.96
+04_names_01,indian_names,hi,whisper-1,Priya Krishnamurthy se baat karni hai accounts department mein.,प्रिया कृष्णमूर्टी से बात करनी है अकाउंट्स डिपार्ट्मेंट में।,1.0,1.14
+04_names_02,indian_names,hi,whisper-1,Venkatesh Subramaniam ka order Thiruvananthapuram branch pe hai.,Venkatesh Subramanyam का ओर्डर तिरुवनन्तपूरम ब्रांच पे है,0.875,1.96
+04_names_03,indian_names,en,whisper-1,Please connect me to Abhijit Bhattacharya from the Kolkata office.,Please connect me to Abhijeet Bhattacharya from the Kolkata office.,0.1,0.71
+05_address_01,address_pin,hi,whisper-1,"Mera address hai 42 Linking Road, Bandra West, Mumbai 400050.","मेरा अड्रेस है 42 Linking Road, Bandra West, मुम्बई 4000050",0.5,0.94
+05_address_02,address_pin,en,whisper-1,"Please deliver to flat number 7B, Indiranagar, Bengaluru, PIN 560038.","Please deliver to flat number 7B, Indiranagar, Bengaluru, pin 560038.",0.0,4.78
+05_address_03,address_pin,hi,whisper-1,"Gurgaon sector 29, Haryana, pin code 122001 pe bhej do.","गुर्गान सेक्टर 29, हरियाना, PIN CODE 122001 पे भेजे दो.",0.6,2.32
+06_callcenter_01,callcenter,hi,whisper-1,"Aapka complaint number hai CR-4421, hum 48 ghante mein resolve karenge.","आपका complaint number है CR4421, हम 48 घंटे में resolve करेंगे.",0.6364,2.71
+06_callcenter_02,callcenter,en,whisper-1,"Your ticket ID is TKT dash 9 9 8 7, escalation team will call back.",Your ticket ID is TKT-9987. Escalation team will call back.,0.4,0.61
+06_callcenter_03,callcenter,hi,whisper-1,"Main aapki problem samajh gaya, ek minute hold karein please.",मैं आपकी प्रॉबलम समझ गया। एक मिनिट होल्ट करें प्लीज।,1.0,2.88
